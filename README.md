@@ -44,5 +44,5 @@ sh
 python quiz_game.py
 
 ### Author
-*sneha H*  
-GitHub: [snehah13](https://github.com/snehah13)
+*Priyank m*  
+GitHub: [priyankamadawal1993-cmyk]
